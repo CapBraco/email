@@ -1,0 +1,35 @@
+textarea {
+    min-height: 400px;
+}
+.inbox{
+    border: 1px solid black;
+    margin: .5vmin 0;
+    padding: 3vmin;
+    border-radius: 10px;
+}
+.inbox h3{
+    font-size: 3vmin;
+    font-weight: 700;
+}
+.inbox h6{
+    font-weight: 100;
+    font-size: 2vmin;
+}
+span{
+    font-size: 3vmin;
+    font-weight: 700;
+}
+.emailView{
+    width: 100%;
+    background-color: rgba(128, 128, 128, 0.051);
+    padding: 5vmin;
+    border-radius: 10px;
+}
+.emailView h4{
+    font-weight: 200;
+    font-size: 2vmin;
+}
+.emailView p{
+    font-weight: 500;
+    font-size: 3vmin;
+}
